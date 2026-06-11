@@ -1,0 +1,254 @@
+/* ================= RESET ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    transition: all 0.2s ease-in-out;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background: linear-gradient(135deg,#00c6a2,#0072ff);
+    min-height:100vh;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar{
+    width:260px;
+    min-height:100vh;
+    background:rgba(0,0,0,0.25);
+    backdrop-filter:blur(15px);
+    padding:20px;
+}
+
+.sidebar-logo{
+    width:90px;
+    margin-bottom:10px;
+}
+
+.menu{
+    list-style:none;
+    margin-top:30px;
+}
+
+.menu li{
+    margin-bottom:12px;
+}
+
+.menu a{
+    color:#fff;
+    text-decoration:none;
+    padding:10px;
+    display:block;
+    border-radius:10px;
+}
+
+.menu a:hover{
+    transform:translateX(5px);
+    background:rgba(255,255,255,0.2);
+}
+
+.menu li.active a{
+    background:rgba(255,255,255,0.25);
+}
+
+/* ================= CONTENT ================= */
+.content{
+    flex:1;
+    padding:30px;
+}
+
+/* ================= GLOBAL WHITE CARD ================= */
+.dashboard-card,
+.chart-card,
+.table-card,
+.settings-card{
+    background:#fff !important;
+    color:#111 !important;
+    border-radius:18px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* ================= CHART ================= */
+.chart{
+    display:flex;
+    gap:15px;
+    align-items:flex-end;
+}
+
+.bar{
+    width:40px;
+    border-radius:10px;
+    color:#fff;
+    font-size:12px;
+    text-align:center;
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    padding-bottom:5px;
+    font-weight:600;
+}
+
+.bar:nth-child(1){background:linear-gradient(180deg,#00c6a2,#00a8ff);}
+.bar:nth-child(2){background:linear-gradient(180deg,#ff6b6b,#ff8e53);}
+.bar:nth-child(3){background:linear-gradient(180deg,#f9ca24,#f0932b);}
+.bar:nth-child(4){background:linear-gradient(180deg,#6c5ce7,#a29bfe);}
+.bar:nth-child(5){background:linear-gradient(180deg,#00b894,#55efc4);}
+.bar:nth-child(6){background:linear-gradient(180deg,#0984e3,#74b9ff);}
+
+/* ================= PROGRESS ================= */
+.progress{
+    background:#e9ecef !important;
+    height:12px;
+    border-radius:20px;
+}
+
+.progress-bar{
+    background:linear-gradient(90deg,#00c6a2,#0072ff) !important;
+}
+
+/* ================= TASK ================= */
+.task-card{
+    background:#f8f9fa !important;
+    border:1px solid #e6e6e6 !important;
+    border-radius:14px;
+    padding:15px;
+    color:#111 !important;
+}
+
+/* PRIORITY */
+.high{color:#ff4d4d;font-weight:700;}
+.medium{color:#f4b400;font-weight:700;}
+.low{color:#34a853;font-weight:700;}
+
+/* ================= LOGIN ================= */
+.login-card{
+    background:rgba(255,255,255,0.12);
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter:blur(20px);
+    padding:40px;
+    border-radius:25px;
+    width:420px;
+    color:#fff;
+}
+
+.custom-input{
+    width:100%;
+    height:52px;
+    border-radius:14px;
+    border:none;
+    padding:10px;
+}
+
+.login-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:14px;
+    background:white;
+    color:#0072ff;
+    font-weight:700;
+}
+
+/* ================= REMINDER FIX (INI YANG KAMU MAU) ================= */
+/* 3 box: Hari Ini / Selesai / Prioritas Tinggi -> jadi PUTIH */
+
+.stat-card{
+    background:#fff !important;
+    color:#111 !important;
+    border-radius:18px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+/* ================= FIX DASHBOARD TEXT ================= */
+.dashboard-card h2,
+.dashboard-card h5,
+.dashboard-card p,
+.chart-card h4,
+.chart-card span{
+    color:#111 !important;
+}
+
+/* khusus biar angka tetap keliatan */
+.dashboard-card h2{
+    font-weight:700;
+}
+/* ================= PELANGGAN ================= */
+
+.profile-card,
+.track-card,
+.chat-card,
+.info-card{
+    background:#fff;
+    color:#111;
+    border-radius:18px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Dashboard Pelanggan */
+
+.info-card h4,
+.info-card p{
+    color:#111 !important;
+}
+
+/* Chat */
+
+.chat-card{
+    height:70vh;
+    display:flex;
+    flex-direction:column;
+}
+
+.chat-box{
+    flex:1;
+    overflow-y:auto;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.msg{
+    max-width:70%;
+    padding:10px 14px;
+    border-radius:14px;
+}
+
+.msg.left{
+    background:#e9ecef;
+    color:#111;
+    align-self:flex-start;
+}
+
+.msg.right{
+    background:#0072ff;
+    color:#fff;
+    align-self:flex-end;
+}
+
+/* Tracking */
+
+.step{
+    background:#f8f9fa;
+    border-left:4px solid #34a853;
+    color:#111;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.pending{
+    border-left:4px solid #f4b400;
+}
+
+/* Profil */
+
+.profile-avatar{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+}
